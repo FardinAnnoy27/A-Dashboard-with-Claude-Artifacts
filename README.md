@@ -166,10 +166,4 @@ Add a dark/light mode toggle button at the top of the dashboard.
 
 ---
 
-## 🎯 Who Is This For?
-
-This is perfect for you, **Fardin** — it's a pure AI interaction + prompt engineering project with zero setup overhead. You'll practice the iterative prompting workflow that's foundational to everything from Claude Code to building full AI apps. 💪🔥
-
----
-
-Your full step-by-step instructions with screenshots, troubleshooting tips, and reflection tasks are all in the project — scroll through each step to follow along! Want me to take you to a specific step to get started? 👇
+eenshots, troubleshooting tips, and reflection tasks are all in the project — scroll through each step to follow along! Want me to take you to a specific step to get started? 👇
